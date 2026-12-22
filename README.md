@@ -4,7 +4,7 @@
 
 Selección de soluciones de análisis de rendimiento deportivo. Cada caso explica la necesidad, el desarrollo realizado y los materiales disponibles para revisar el resultado y su implementación.
 
-[Perfil profesional](https://github.com/fransalasdat) · [LinkedIn](https://www.linkedin.com/in/salasfrancoemanuel/) · [Guía para abrir los proyectos](docs/USO.md)
+[Portfolio web](https://franco-salas-data.jokeytoast8.chatgpt.site/) · [Perfil de GitHub](https://github.com/fransalasdat) · [LinkedIn](https://www.linkedin.com/in/salasfrancoemanuel/) · [Guía para abrir los proyectos](docs/USO.md)
 
 ## Casos seleccionados
 

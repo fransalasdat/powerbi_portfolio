@@ -1,0 +1,26 @@
+# Power BI: cache y configuracion de la computadora
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+**/.pbi/unappliedChanges.json
+*.pbix
+*.tmp
+
+# Entorno, secretos y archivos privados de configuracion
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python y editores
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+
+# Sistema y logs
+.DS_Store
+Thumbs.db
+*.log

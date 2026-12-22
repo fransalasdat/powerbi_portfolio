@@ -1,10 +1,31 @@
-# 📊 Informe Estadístico de Rendimiento Deportivo - Power BI Report
-Desarrollo de un Informe en formato PDF con capacidad para admitir un segmentador que engloba a múltiples jugadores que estén recibiendo los servicios de la compañía, con el propósito de analizar su rendimiento deportivo.   
-Podrás visualizar e interactuar directamente con el Dashboard [aquí](https://app.powerbi.com/view?r=eyJrIjoiZjU2ZGE4NzUtMDVlNi00ZGI4LTlmNGEtMmYwNDFhODNiZDc4IiwidCI6Ijg1MjI2NjJhLTVkYTctNGE1Zi05ZDM0LWFmNzAzNTM3NzIyZCIsImMiOjR9)👁️ 
+# Informe estadístico de rendimiento deportivo
 
-## 🗂 Estructura del repositorio 
+**Análisis de jugadores · Segmentación · Documentación de resultados**
 
-El repositorio contiene:
-- [PDF](https://github.com/fransalasdat/portfolio/blob/main/3_Solucion_GiocaMeglio_IERD/3.%20Solucion%20GiocaMeglio%20IERD%20.pdf) explicativo del desarrollo y análisis realizado.
-- [Proyecto](https://github.com/fransalasdat/portfolio/tree/main/3_Solucion_GiocaMeglio_IERD/Proyecto_pbip) de modelo semántico y tablero en .pbip final entregado al cliente (disponible para desarrolladores).
+[Volver al portfolio](../README.md) · [Abrir informe publicado](https://app.powerbi.com/view?r=eyJrIjoiZjU2ZGE4NzUtMDVlNi00ZGI4LTlmNGEtMmYwNDFhODNiZDc4IiwidCI6Ijg1MjI2NjJhLTVkYTctNGE1Zi05ZDM0LWFmNzAzNTM3NzIyZCIsImMiOjR9)
 
+## Necesidad
+
+Organizar el análisis del rendimiento deportivo de jugadores atendidos por el cliente, permitiendo seleccionar el conjunto de jugadores relevante y presentar sus indicadores en un informe.
+
+## Desarrollo realizado
+
+Desarrollo de un modelo semántico e informe Power BI sobre información proveniente de Wyscout. La solución incorpora segmentación para analizar jugadores y una presentación orientada al informe documental.
+
+El proyecto PBIP/TMDL permite revisar las tablas, relaciones, transformaciones y medidas que sustentan la presentación.
+
+## Resultado y evidencia
+
+La solución cuenta con informe publicado, PDF explicativo, capturas y proyecto de desarrollo versionado.
+
+![Vista del informe estadístico de rendimiento deportivo](../docs/images/rendimiento-deportivo-01.png)
+
+![Segunda vista del informe estadístico de rendimiento deportivo](../docs/images/rendimiento-deportivo-02.png)
+
+## Materiales
+
+- [Documento de la solución](<3. Solucion GiocaMeglio IERD .pdf>).
+- [Proyecto PBIP y modelo TMDL](Proyecto_pbip/).
+- [Guía de apertura y fuentes](../docs/USO.md).
+
+Las capturas muestran el caso disponible; reproducir la actualización requiere disponer de las fuentes y revisar su configuración.

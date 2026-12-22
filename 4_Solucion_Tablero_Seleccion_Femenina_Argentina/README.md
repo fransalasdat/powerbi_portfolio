@@ -1,10 +1,28 @@
-# 📊 Tablero Selección Femenina Argentina - Power BI Report
-El propósito de este proyecto fue realizar un desarrollo enfocado a seguir a jugadoras puntuales usuarias de mi cliente a traves de un software de marcador.   
+# Seguimiento de jugadoras — Selección Argentina Femenina
 
-Podrás visualizar e interactuar directamente con el Dashboard [aquí](https://app.powerbi.com/view?r=eyJrIjoiMGZmNjcyNjItOGE4NS00ZWZiLTg5MzItNzQyM2JiOWEwZGNiIiwidCI6Ijg1MjI2NjJhLTVkYTctNGE1Zi05ZDM0LWFmNzAzNTM3NzIyZCIsImMiOjR9)👁️ 
+**Rendimiento por partido · LongoMatch · Power BI**
 
-## 🗂 Estructura del repositorio 
+[Volver al portfolio](../README.md) · [Abrir informe publicado](https://app.powerbi.com/view?r=eyJrIjoiMGZmNjcyNjItOGE4NS00ZWZiLTg5MzItNzQyM2JiOWEwZGNiIiwidCI6Ijg1MjI2NjJhLTVkYTctNGE1Zi05ZDM0LWFmNzAzNTM3NzIyZCIsImMiOjR9)
 
-El repositorio contiene:
-- [PDF](https://github.com/fransalasdat/portfolio/blob/main/4_Solucion_Tablero_Seleccion_Femenina_Argentina/4.%20Tablero%20de%20Rendimiento%20Seleccion%20Argentina%20Femenina.pdf) explicativo del desarrollo y análisis realizado.
-- [Proyecto](https://github.com/fransalasdat/portfolio/tree/main/4_Solucion_Tablero_Seleccion_Femenina_Argentina/Proyecto_pbip) de modelo semántico y tablero en .pbip final entregado al cliente (disponible para desarrolladores).
+## Necesidad
+
+Dar seguimiento a jugadoras incluidas en el alcance del trabajo del cliente, a partir de información registrada con software de marcado de partidos.
+
+## Desarrollo realizado
+
+Construcción del modelo semántico y del tablero Power BI utilizando información proveniente de LongoMatch. Las definiciones disponibles permiten revisar el tratamiento de partidos, jugadoras y medidas de pases, duelos, duelos aéreos y minutos jugados.
+
+## Resultado y evidencia
+
+Se conserva el informe publicado, dos capturas y el proyecto PBIP/TMDL. Estos materiales permiten evaluar tanto la presentación como las definiciones del modelo.
+
+![Vista del informe de Selección Argentina Femenina](../docs/images/seleccion-femenina-01.png)
+
+![Segunda vista del informe de Selección Argentina Femenina](../docs/images/seleccion-femenina-02.png)
+
+## Materiales
+
+- [Proyecto PBIP y modelo TMDL](Proyecto_pbip/).
+- [Guía de apertura y fuentes](../docs/USO.md).
+
+Esta ficha no enlaza un PDF: el archivo anterior no contenía un documento válido y fue retirado. La actualización del proyecto requiere revisar el acceso a las fuentes originales.
